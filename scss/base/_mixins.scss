@@ -1,0 +1,131 @@
+.container {
+  max-width: var(--container-size);
+  margin: auto;
+  transition: 0.3s all;
+}
+
+.purple_btn {
+  background: var(--purple);
+  border-radius: 20px;
+  padding-block: 19px;
+  border: 2px solid var(--purple);
+  color: #fff;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+  line-height: 140%;
+  text-transform: capitalize;
+  transition: 0.3s all;
+  i {
+    transition: 0.3s all;
+  }
+  &:hover {
+    background: none;
+    i {
+      color: var(--purple);
+    }
+  }
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.subtitle {
+  font-size: var(--subtitle-size);
+  line-height: 160%;
+  color: #fff;
+  text-transform: capitalize;
+  margin-top: 10px;
+}
+
+.little_title {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 140%;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.owner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  margin-top: 10px;
+  line-height: 140%;
+}
+
+.title {
+  font-weight: 600;
+  font-size: var(--title-size);
+  line-height: 120%;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.empty_btn {
+  padding-inline: 50px;
+  padding-block: 19px;
+  border-radius: 20px;
+  border: 2px solid var(--purple);
+  background: none;
+  color: #fff;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  transition: 0.3s all;
+  i {
+    color: var(--purple);
+    transition: 0.3s all;
+  }
+  &:hover {
+    background: var(--purple);
+    i {
+      color: #fff;
+    }
+  }
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.headline {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.form {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  input {
+    width: 100%;
+    border-radius: 20px;
+    padding-left: 20px;
+    height: 60px;
+    border: none;
+    outline: none;
+  }
+  button {
+    position: absolute;
+    right: 0;
+    height: 60px;
+    padding-inline: 50px;
+    &:hover {
+      background: #fff;
+      color: var(--purple);
+    }
+  }
+}
+
+.small_btn {
+  width: 100%;
+  margin-top: 40px;
+  display: none;
+}

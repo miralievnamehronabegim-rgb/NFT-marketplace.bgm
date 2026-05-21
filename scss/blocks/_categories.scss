@@ -1,0 +1,22 @@
+.categories {
+    padding-block: var(--padding-block-size);
+    .categories__items {
+        .categories__content {
+            margin-top: var(--content-margin-size);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            .categories__item {
+                background: var(--dark-gray);
+                border-radius: 20px;
+                &-img {
+                    width: 100%;
+                }
+                &-title {
+                    padding: 20px 30px 25px 30px;
+                    
+                }
+            }
+        }
+    }
+}

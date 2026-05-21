@@ -1,0 +1,52 @@
+.promo {
+  padding-block: 80px;
+  .promo__items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    gap: 30px;
+    .promo__text {
+      .promo__title {
+        font-size: var(--main-title-size);
+        color: #fff;
+        font-weight: 600;
+        line-height: 110%;
+        text-transform: capitalize;
+      }
+      .promo__subtitle {
+        margin-top: 20px;
+      }
+    }
+    .promo__card {
+      grid-column: 2/3;
+      grid-row: 1/4;
+      border-radius: 20px;
+      background: var(--dark-gray);
+      &-img {
+        width: 100%;
+      }
+      &-text {
+        padding: 22px 20px;
+      }
+    }
+    .promo__btn {
+      max-width: 224px;
+    }
+    .promo__info {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      color: #fff;
+      &-num {
+        font-family: var(--space-mono);
+        font-size: var(--promo-info-num-size);
+        font-weight: 700;
+        line-height: 140%;
+      }
+      &-text {
+        font-size: var(--promo-info-text-size);
+        line-height: 160%;
+      }
+    }
+  }
+}

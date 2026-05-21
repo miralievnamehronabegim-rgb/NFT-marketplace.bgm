@@ -1,0 +1,26 @@
+.works {
+    padding-block: var(--padding-block-size);
+    .works__items {
+        .works__content {
+            margin-top: 48px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            .works__item {
+                background: var(--dark-gray);
+                border-radius: 20px;
+                padding: 10px 30px 30px 30px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+                text-align: center;
+                &-descr {
+                    margin-top: 10px;
+                    line-height: 140%;
+                    color: #fff;
+                }
+            }
+        }
+    }
+}
